@@ -1,0 +1,1 @@
+# Ex-No-04---Design-and-Implementation-of-D-Latch-using-Synopsys-EDA-Tools-
